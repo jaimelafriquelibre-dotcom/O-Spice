@@ -86,3 +86,19 @@ button,.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next
 @keyframes story-mark-drift{0%,100%{transform:translate3d(0,0,0) rotate(-2deg) scale(1)}50%{transform:translate3d(0,-10px,0) rotate(2deg) scale(1.035)}}
 @keyframes story-kicker-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.story-home .stage-image img,.story-home .story-beat .beat-copy{transition:none}.story-home .stage-3d img,.story-home .story-beat.is-current .kicker{animation:none}}
+
+/* Center the reading hierarchy and calls to action across every content page. */
+.detail-page main :is(h1,h2,h3,p,.kicker,.small-label,.beat-aside,.detail-number,.media-caption,.image-credit,.truth-note,.hours-note){text-align:center}
+.detail-page main :is(.detail-copy,.chapter-text,.taste-intro,.together-content,.finale-copy,.flavour-copy,.meet-hero>div,.google-details>div,.google-media>div,.contact-story){margin-inline:auto}
+.detail-page main :is(.detail-copy,.chapter-text,.taste-intro,.together-content,.finale-copy,.flavour-copy,.meet-hero>div,.google-details>div,.google-media>div,.contact-story)>p:not(.kicker){margin-inline:auto}
+.detail-page main :is(.detail-hero,.detail-body,.flavour-hero,.meet-hero,.google-details,.google-media,.contact-story){text-align:center}
+.detail-page main :is(.detail-hero,.detail-body,.flavour-hero,.meet-hero,.google-details,.google-media,.contact-story) :is(.detail-actions,.final-actions,.terrace-actions,.meet-actions,.menu-posters){justify-content:center}
+.detail-page main :is(.detail-hero,.flavour-hero,.meet-hero) :is(a,button){margin-inline:auto}
+.detail-page main :is(.dish-grid,.venue-photo-grid,.meet-photo-row){text-align:center}
+.story-home .story-beat .beat-copy{text-align:center;margin-inline:auto}
+.story-home .story-beat .beat-copy>p:not(.kicker){margin-inline:auto}
+.story-home .story-beat .beat-link{margin-inline:auto}
+.story-home .participate-copy,.story-home .final-invite-copy{text-align:center;margin-inline:auto}
+.story-home .participate-copy>p,.story-home .final-invite-copy>p:not(.kicker){margin-inline:auto}
+.story-home .participate-copy .beat-link,.story-home .final-actions{justify-content:center}
+@media(max-width:720px){.detail-page main :is(.detail-body,.flavour-hero,.meet-hero,.google-details,.google-media){text-align:center}.detail-page main :is(.detail-actions,.meet-actions,.terrace-actions){justify-content:center}}
