@@ -48,3 +48,26 @@ button,.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next
 .flavour-gallery-heading{margin:72px 0 32px}.flavour-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.flavour-gallery img{height:auto;aspect-ratio:4/3;object-fit:cover}.flavour-gallery article>div{padding:15px 14px 18px}.flavour-gallery h3{font-size:20px}.flavour-gallery .dish-description{font-size:9px;line-height:1.65}
 @media(max-width:900px){.flavour-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.flavour-gallery{grid-template-columns:1fr}.flavour-gallery img{aspect-ratio:4/3}.flavour-gallery-heading{margin-top:55px}}
+/* Unified pill controls: centered labels, stronger contrast and generous targets. */
+:is(.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next,.terrace-source,.menu-posters a){display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:44px;padding:11px 18px;border:1.5px solid #f0b16f;border-radius:999px;font-weight:700;line-height:1.35;transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .18s ease}
+.story-home :is(.story-cta,.enter-story,.beat-link,.chapter-next,.meet-button),.participate-copy .beat-link{background:#b84f2b;color:#fff8ef;border-color:#f0b16f}
+.story-home :is(.story-cta,.enter-story,.beat-link,.chapter-next,.meet-button):hover,.participate-copy .beat-link:hover{background:#e27642;color:#fff;border-color:#ffe0b7}
+.story-home .story-cta span,.story-home .beat-link span{color:#ffe0b7}
+.final-actions,.terrace-actions,.meet-actions{justify-content:center;align-items:center}
+.final-actions .story-cta.quiet{background:transparent;color:var(--ivory);border-color:#f0b16f}
+.final-actions .story-cta.quiet:hover{background:#f0b16f;color:#1b1713}
+.detail-page .menu-toggle{display:none;place-items:center;width:44px;height:44px;padding:0;border:1.5px solid #f0b16f;border-radius:999px;background:#a84e2d;color:#fff8ef}
+.detail-page .menu-toggle:hover{background:#d65e32;color:#fff}
+.participate .scene-picker{border:0;padding-top:1px}
+.participate .scene-choice{display:flex;justify-content:center;align-items:center;text-align:center;width:100%;min-height:48px;height:auto;margin:8px 0;padding:10px 16px;border:1.5px solid #a84e2d;border-radius:999px;background:#fff8f0;color:#562719}
+.participate .scene-choice>span,.participate .scene-choice>i{display:none}
+.participate .scene-choice>b{font:600 16px var(--serif)}
+.participate .scene-choice:hover,.participate .scene-choice.active{background:#a84e2d;color:#fff8f0;border-color:#eaa862}
+.participate .scene-choice.active>b{color:inherit}
+.menu-posters a{position:relative;justify-content:center;text-align:center;padding-inline:34px}
+.menu-posters a span{position:absolute;right:16px}
+.dish-grid article>div,.venue-photo-grid figcaption{text-align:center}
+.story-home .scroll-story{height:max(500svh,3200px)}
+.story-home .story-beat{height:max(100svh,640px)}
+@media(max-width:620px){.story-home .scroll-story{height:max(500svh,3000px)}.story-home .story-beat{height:max(100svh,600px);padding:82px 7vw 72px;align-items:flex-end}.story-home .story-stage{height:100svh;min-height:600px}.story-home .beat-copy{padding-bottom:38px}.story-home .beat-copy h2{font-size:clamp(38px,10vw,56px)}.story-home .beat-copy>p:not(.kicker){font-size:11px}.story-home .beat-progress{bottom:18px}.final-actions,.terrace-actions,.meet-actions{gap:10px}.detail-page .menu-toggle{display:grid}.detail-page .nav-action{margin-right:10px}}
+@media(prefers-reduced-motion:reduce){:is(.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next,.terrace-source,.menu-posters a){transition:none}}
