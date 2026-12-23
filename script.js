@@ -55,3 +55,11 @@ if(table){
   table.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;event.preventDefault();ry+=event.key==='ArrowLeft'?-8:event.key==='ArrowRight'?8:0;rx+=event.key==='ArrowUp'?4:event.key==='ArrowDown'?-4:0;rx=Math.max(-12,Math.min(12,rx));render()});
   render();
 }
+
+// Subtle pointer magnetism for actionable controls; no effect on touch/reduced-motion.
+if(matchMedia('(pointer:fine) and (prefers-reduced-motion: no-preference)').matches){
+  document.querySelectorAll('a,button').forEach(el=>{
+    el.addEventListener('pointermove',event=>{const r=el.getBoundingClientRect(),x=event.clientX-(r.left+r.width/2),y=event.clientY-(r.top+r.height/2);el.style.setProperty('--mag-x',`${x*.12}px`);el.style.setProperty('--mag-y',`${y*.12}px`)});
+    el.addEventListener('pointerleave',()=>{el.style.setProperty('--mag-x','0px');el.style.setProperty('--mag-y','0px')});
+  });
+}
