@@ -39,13 +39,13 @@ const table=document.querySelector('#interactive-table');
 if(table){
   const choices=[...document.querySelectorAll('.scene-choice')];
   const image=document.querySelector('#interactive-image'),label=document.querySelector('#food-label');
-  const scenes={fire:{src:'assets/ambiance-braise.jpg',label:'BRAISE'},table:{src:'assets/ambiance-table.jpg',label:'AMBIANCE'},together:{src:'assets/grill.jpg',label:'LE LIEU'}};
+  const scenes={fire:{src:'assets/facebook-yassa.jpg',label:'YASSA'},table:{src:'assets/facebook-tchep.jpg',label:'TCHEP'},together:{src:'assets/facebook-soupe-poisson.jpg',label:'SOUPE DE POISSON'}};
   let rx=0,ry=-12,drag=null;
   const render=()=>{table.style.setProperty('--rotate-x',`${rx}deg`);table.style.setProperty('--rotate-y',`${ry}deg`)};
   choices.forEach((button,index)=>button.addEventListener('click',()=>{
     const scene=scenes[button.dataset.pick];if(!scene)return;
     choices.forEach(item=>{const selected=item===button;item.classList.toggle('active',selected);item.setAttribute('aria-pressed',String(selected))});
-    if(image){image.src=scene.src;image.alt=`Image d’ambiance — ${scene.label.toLowerCase()}, illustration et non photo d’un plat O’ Spice`}
+    if(image){image.src=scene.src;image.alt=`Affiche menu O Spice : ${scene.label.toLowerCase()}`}
     if(label)label.textContent=scene.label;
     ry=[-12,8,28][index]??ry;render();
   }));
