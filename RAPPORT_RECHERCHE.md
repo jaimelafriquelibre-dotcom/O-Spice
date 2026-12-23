@@ -50,3 +50,15 @@ Le site est une maquette fonctionnelle statique. Les CTA ouvrent Facebook ou une
 - `rendez-vous.html` : adresse présentée par Facebook, lien d’itinéraire, contact et photo de la salle.
 
 La navigation globale est reliée entre ces pages; le bouton WhatsApp apparaît sur chaque page. Le numéro WhatsApp vient de l’affiche publique et nécessite confirmation par le propriétaire.
+
+## Complément Google Business Profile consulté le 23 décembre 2026
+
+- **Nom/catégorie :** O’Spice, restaurant africain.
+- **Note visible :** 4,3/5 sur 58 avis Google. La note affichée est datée de cette consultation et évolue; aucun extrait d’avis n’est republié.
+- **Adresse :** plus code `926P+9F8`, Rue I75, Abidjan. Facebook mentionne « Bonoumin, derrière Chic Shop »; à confirmer que ces indications désignent exactement le même point.
+- **Téléphone :** 07 09 44 0909, également affiché dans un extrait public Facebook et dans une affiche de la page.
+- **Horaires :** fiche indiquée ouverte avec fermeture à 22:00 lors de la consultation. Les heures par jour n’ont pas été confirmées; ne pas extrapoler.
+- **Services listés :** formule à volonté, terrasse, menu enfant.
+- **Menu/extrait de recherche :** une publication résumée par Google parle de « soupes épicées », tarif 1 500 F avec accompagnement offert, et réservation/livraison au numéro affiché. L’extrait ne donne pas une date assez claire pour garantir le tarif actuel; il est marqué à confirmer dans le site.
+- **Photos/vidéo Google :** la fiche expose plusieurs photos et une vidéo de 20 secondes intitulée « Sauté de Cochon », attribuée à un contributeur. La source affiche un avertissement de droits d’auteur pour les photos. Aucune photo ni vidéo d’utilisateur Google n’est téléchargée ou rehébergée; le site renvoie vers la fiche Google pour consulter cette vidéo et ses médias.
+- **Implémentation :** page rendez-vous enrichie avec les attributs de fiche, note attribuée/datable, lien Maps intégré et accès vers la vidéo sur Google. Page saveurs enrichie par l’entrée soupe épicée avec note tarifaire à vérifier.
