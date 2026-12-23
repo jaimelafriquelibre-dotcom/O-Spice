@@ -71,3 +71,6 @@ button,.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next
 .story-home .story-beat{height:max(100svh,640px)}
 @media(max-width:620px){.story-home .scroll-story{height:max(500svh,3000px)}.story-home .story-beat{height:max(100svh,600px);padding:82px 7vw 72px;align-items:flex-end}.story-home .story-stage{height:100svh;min-height:600px}.story-home .beat-copy{padding-bottom:38px}.story-home .beat-copy h2{font-size:clamp(38px,10vw,56px)}.story-home .beat-copy>p:not(.kicker){font-size:11px}.story-home .beat-progress{bottom:18px}.final-actions,.terrace-actions,.meet-actions{gap:10px}.detail-page .menu-toggle{display:grid}.detail-page .nav-action{margin-right:10px}}
 @media(prefers-reduced-motion:reduce){:is(.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next,.terrace-source,.menu-posters a){transition:none}}
+
+/* Opaque fixed header for clear contrast on every page. */
+.nav{position:fixed;top:0;left:0;right:0;background:#100e0c;border-bottom:1px solid #ffffff24;backdrop-filter:none}
