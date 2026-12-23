@@ -74,3 +74,15 @@ button,.nav-action,.story-cta,.enter-story,.beat-link,.meet-button,.chapter-next
 
 /* Opaque fixed header for clear contrast on every page. */
 .nav{position:fixed;top:0;left:0;right:0;background:#100e0c;border-bottom:1px solid #ffffff24;backdrop-filter:none}
+
+/* Let the pinned story respond visibly to the reader's progress. */
+.story-home .story-stage{--story-progress:0;isolation:isolate}
+.story-home .stage-image img{transform:scale(calc(1.08 - var(--story-progress,0)*.035));transition:opacity .9s ease,filter .9s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.story-home .stage-3d img{animation:story-mark-drift 7s ease-in-out infinite;filter:drop-shadow(0 24px 38px #0008)}
+.story-home .story-beat .beat-copy{opacity:.52;transform:translate3d(0,24px,0);transition:opacity .65s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.story-home .story-beat.is-current .beat-copy{opacity:1;transform:translate3d(0,0,0)}
+.story-home .story-beat.is-current .kicker{animation:story-kicker-in .65s both}
+.story-home .stage-bottomline #stage-word{transition:opacity .25s ease,color .25s ease}
+@keyframes story-mark-drift{0%,100%{transform:translate3d(0,0,0) rotate(-2deg) scale(1)}50%{transform:translate3d(0,-10px,0) rotate(2deg) scale(1.035)}}
+@keyframes story-kicker-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.story-home .stage-image img,.story-home .story-beat .beat-copy{transition:none}.story-home .stage-3d img,.story-home .story-beat.is-current .kicker{animation:none}}

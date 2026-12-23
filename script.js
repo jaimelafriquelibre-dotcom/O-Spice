@@ -20,6 +20,8 @@ if(story){
     const range=Math.max(1,story.offsetHeight-innerHeight);
     const amount=Math.min(1,Math.max(0,-rect.top/range));
     if(progress) progress.style.transform=`scaleX(${amount})`;
+    story.style.setProperty('--story-progress',amount.toFixed(4));
+    stage?.style.setProperty('--story-progress',amount.toFixed(4));
     const index=Math.min(beats.length-1,Math.max(0,Math.round(amount*(beats.length-1))));
     if(index===active)return;
     active=index;
